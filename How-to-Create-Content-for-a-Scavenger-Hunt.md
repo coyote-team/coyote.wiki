@@ -2,13 +2,13 @@ Before a Scavenger Hunt begins, the museum staff is responsible for configuring 
 
 <hr>
 
-**Scavenger Hunt Bundle Example:** *(A "bundle" is when a resource is sent to the Scanveger Hunt with a clue, hint, clue prompt, and answer.)*
+**Scavenger Hunt Bundle Example:** *(A "bundle" is when a resource is sent to the Scanveger Hunt with a clue, hint, question, and answer.)*
 
 * **Clue:** Small white circles connected by thin wire balance opposite a thicker orange wire weighted by an orange rudder-like shape.
 * **Hint 1:** It’s in Heaven and Earth
 * **Hint 2:** It’s all on the table
 * **Hint 3:** Not all mobiles hang from the ceiling
-* **Answer Prompt:** What’s the first word in the title?
+* **Question:** What’s the first word in the title?
 * **Answer:** Orange
 
 <hr>
@@ -22,18 +22,18 @@ Before a Scavenger Hunt begins, the museum staff is responsible for configuring 
     * **Status:** Approved
     * **IMPORTANT:** only 1 clue should have "approved status.
 
-## Create an Answer Prompt
+## Create an Question
   * Access the resource you want to include in the Scavenger Hunt > click "Describe" 
     * **Text:** Include your clue here. 
-    * **Metum:** Scavenger Hunt: Clue Prompt
+    * **Metum:** Scavenger Hunt: Question
     * Click "Create Description"
-  * In the resource's list of representations, click "Edit" next to the "Scavenger Hunt: Answer Prompt" that you would like to officially include in the Scavenger Hunt. 
+  * In the resource's list of representations, click "Edit" next to the "Scavenger Hunt: Question" that you would like to officially include in the Scavenger Hunt. 
     * **Status:** Approved
-    * **IMPORTANT:** only 1 answer prompt should have "approved" status.
+    * **IMPORTANT:** only 1 question should have "approved" status.
 
 ## Create an Answer
   * Access the resource you want to include in the Scavenger Hunt > click "Describe" 
-    * **Text:** Include the answer to your clue prompt here. 
+    * **Text:** Include the answer to your Question here. 
     * **Metum:** Scavenger Hunt: Answer
     * Click "Create Description"
   * In the resource's list of representations, click "Edit" next to the "Scavenger Hunt: Answer" that you would like to officially include in the Scavenger Hunt. 
