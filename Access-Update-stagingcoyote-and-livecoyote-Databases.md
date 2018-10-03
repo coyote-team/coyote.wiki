@@ -1,3 +1,5 @@
+# With Heroku pg:psql
+
 _Details here: https://devcenter.heroku.com/articles/heroku-postgresql#pg-psql_
 
 This is the process to update Scavenger Hunt Location Colors on staging and production: 
@@ -50,3 +52,17 @@ Double check the updates:
 ```
 SELECT tint FROM scavenger_hunt_locations WHERE id = 1;
 ```
+
+***
+
+# With Heroku Shell + Rails Console
+
+To test out your changes, run: `heroku run rails c --sandbox --app stagingcoyote`
+*  If you ever want to test out different code, queries, or manipulate data without permanently writing to the database use the sandbox option.
+* This will give you a Rails console where you can test out your code and manipulate data in realtime to see what the effects are. Once you exit the console, all changes are rolledback so it's a really safe way to play with production data before you manipulate anything permanently.
+* Notes about `sandbox` from a The Practical Dev article: 
+> Yes, --sandbox is very handy, but I cringe every time I see someone use it on a production system.
+> Sandbox mode doesn't just rollback, it creates an enclosing transaction for all of the commands you do while in that instance of the console. If you change database rows in that transaction, updates to the tables and rows affected can block for other users. This can cause lockups for other users if used in production.
+> Any rails console actions on production should be done carefully, and should (IMHO) never use --sandbox. Sandbox mode is really useful for development and other non-critical systems.
+
+After you confirm the changes on staging/sandbox, `heroku run rails c - --app your_app`
